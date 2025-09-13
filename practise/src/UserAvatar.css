@@ -1,0 +1,8 @@
+.name{
+    color: red;
+}
+.container{
+    padding: 70px;
+    border:1px solid black;
+    font-size: medium;
+}
