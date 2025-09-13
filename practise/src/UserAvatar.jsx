@@ -3,7 +3,7 @@ function UserAvatar({name, course, RollNo, BloodGroup, DOB}) {
     const titlestyle ={
     padding: '70px',
     border:'1px solid black',
-    fontSize: 'medium',
+    fontSize: 'large',
     width:'200px',
     
 }

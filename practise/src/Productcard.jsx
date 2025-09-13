@@ -1,12 +1,12 @@
 import "./Productcard.css"
-function Productcard(object)
+function Productcard({product,cost,isAvailable})
 {
     return(
-        <>
-        <p className="product">product : {object.product}</p>
-        <p className="cost">cost : {object.cost}</p>
-        {object.isavailable=== true ?<p className="avail"> IN stock</p> : <p className="not avail">out of stock</p>}
-        </>
+        <div>
+        <p className="product">product : {product}</p>
+        <p className="cost">cost : {cost}</p>
+        {isAvailable=== true ?<p className="avail"> IN stock</p> : <p className="not avail">out of stock</p>}
+        </div>
     )
 }
 export default Productcard
